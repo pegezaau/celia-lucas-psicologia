@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Célia Lucas | Psicologia Clínica em Vila Real</title>
+<meta name="description" content="Dra. Célia Lucas, psicóloga clínica e da saúde em Vila Real. Consultas presenciais e online. Psicologia para o seu bem-estar. Fale no WhatsApp.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF6EF;--cream2:#F3E9DA;--ink:#3A312B;--muted:#72665C;--sage:#5F7563;--sage2:#49604E;--terra:#B85C4A;--terrasoft:#F3DED6;--line:#E7DAC8;--white:#FFFFFF}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--terra)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12}
+h1 em,h2 em{font-style:italic;color:var(--sage2)}
+h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.01em}
+.lead{font-size:18px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--sage);color:#fff;font-weight:800;font-size:16px;padding:16px 26px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--sage2)}
+.btn.ghost{background:transparent;color:var(--sage2);border:2px solid var(--sage);padding:14px 24px}
+.btn svg{width:20px;height:20px;flex:none}
+header{position:sticky;top:0;z-index:50;background:rgba(251,246,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.mono{width:44px;height:44px;flex:none;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:17px}
+.brand .mono{display:grid;place-items:center;color:#fff}
+.brand b{display:block;font-family:'Fraunces',Georgia,serif;font-size:19px;line-height:1.15;color:var(--ink)}
+.brand span{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;align-items:center;gap:26px}
+nav a.nl{text-decoration:none;font-weight:700;font-size:15px;color:var(--ink)}
+nav a.nl:hover{color:var(--sage2)}
+.hd .btn{padding:12px 20px;font-size:15px}
+#menuBtn{display:none;background:transparent;border:2px solid var(--sage);color:var(--sage2);font-weight:800;border-radius:999px;padding:10px 18px;cursor:pointer;font-family:inherit;font-size:15px}
+.hero{padding:72px 0 64px;background:linear-gradient(180deg,var(--cream) 0%,var(--cream2) 100%)}
+.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.hero h1{font-size:clamp(38px,5.4vw,62px);letter-spacing:-.015em;margin:14px 0 18px}
+.hero .sub{font-size:20px;font-weight:700;color:var(--sage2);margin-bottom:12px}
+.hero p{font-size:17px;color:var(--muted);max-width:560px}
+.ctaRow{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 12px}
+.micro{font-size:14px;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;color:var(--sage2)}
+.quoteCard{background:var(--white);border:1px solid var(--line);border-radius:28px;padding:36px 32px;box-shadow:0 18px 44px rgba(73,96,78,.12)}
+.quoteCard .q{font-family:'Fraunces',Georgia,serif;font-size:30px;line-height:1.25;font-style:italic;color:var(--sage2)}
+.quoteCard .who{margin-top:20px;font-weight:800}
+.quoteCard .who span{display:block;font-weight:600;color:var(--muted);font-size:14px}
+.quoteCard ul{list-style:none;margin-top:24px;border-top:1px solid var(--line);padding-top:20px;display:grid;gap:12px}
+.quoteCard li{display:flex;gap:10px;font-weight:600;font-size:15px}
+.quoteCard li::before{content:"✓";color:var(--terra);font-weight:800}
+section{padding:76px 0}
+.secHead{max-width:680px;margin-bottom:40px}
+.secHead h2{margin:12px 0 14px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:30px 28px}
+.card .ic{width:48px;height:48px;border-radius:16px;background:var(--terrasoft);display:grid;place-items:center;margin-bottom:18px}
+.card .ic svg{width:24px;height:24px;stroke:var(--terra)}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:16px}
+.areas{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.areaRow{display:grid;grid-template-columns:72px 1fr 1.2fr;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.areaRow:last-child{border-bottom:0}
+.areaRow .num{font-family:'Fraunces',Georgia,serif;font-size:26px;color:var(--terra);font-weight:700}
+.areaRow h3{font-size:24px}
+.areaRow p{color:var(--muted)}
+.noteBox{margin-top:34px;background:var(--sage);color:#fff;border-radius:24px;padding:30px 32px;font-family:'Fraunces',Georgia,serif;font-size:24px;line-height:1.35}
+.sobreGrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}
+.arch{border-radius:220px 220px 28px 28px;overflow:hidden;border:6px solid var(--white);box-shadow:0 20px 48px rgba(58,49,43,.16)}
+.arch img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.sobreTxt h2{margin:12px 0 18px}
+.sobreTxt p{color:var(--muted);font-size:17px;margin-bottom:16px}
+.checks{list-style:none;display:grid;gap:12px;margin:24px 0 30px}
+.checks li{display:flex;gap:12px;font-weight:700}
+.checks li::before{content:"✓";width:26px;height:26px;flex:none;border-radius:50%;background:var(--terrasoft);color:var(--terra);display:grid;place-items:center;font-size:14px}
+.diff{background:var(--cream2)}
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:30px 28px}
+.step .n{width:44px;height:44px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px;margin-bottom:18px}
+.step h3{font-size:22px;margin-bottom:10px}
+.step p{color:var(--muted)}
+.faqItem{background:var(--white);border:1px solid var(--line);border-radius:20px;margin-bottom:14px;overflow:hidden}
+.faqQ{width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;font-size:17px;font-weight:800;color:var(--ink);padding:22px 26px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faqQ .pm{color:var(--terra);font-size:24px;flex:none}
+.faqA{display:none;padding:0 26px 24px;color:var(--muted);font-size:16px}
+.faqItem.open .faqA{display:block}
+.contact{background:var(--white);border-top:1px solid var(--line)}
+.contactGrid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
+.cList{display:grid;gap:18px;margin-top:28px}
+.cItem{display:flex;gap:16px;align-items:flex-start}
+.cItem .ic{width:46px;height:46px;flex:none;border-radius:14px;background:var(--terrasoft);display:grid;place-items:center}
+.cItem .ic svg{width:22px;height:22px;stroke:var(--terra)}
+.cItem b{display:block}
+.cItem span{color:var(--muted)}
+.cItem a{color:var(--sage2);font-weight:700;text-decoration:none;word-break:break-all}
+form{background:var(--cream);border:1px solid var(--line);border-radius:28px;padding:34px 32px}
+form h3{font-size:26px;margin-bottom:8px}
+form p{color:var(--muted);margin-bottom:22px}
+label{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
+input,select{width:100%;font-family:inherit;font-size:16px;padding:15px 18px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);margin-bottom:18px}
+input:focus,select:focus{outline:2px solid var(--sage);border-color:var(--sage)}
+form .btn{width:100%;justify-content:center}
+.final{background:var(--sage2);color:#fff;text-align:center}
+.final h2{color:#fff;max-width:720px;margin:14px auto 16px}
+.final h2 em{color:var(--terrasoft)}
+.final p{color:#E4EBE2;max-width:600px;margin:0 auto 30px;font-size:17px}
+.final .btn{background:#fff;color:var(--sage2)}
+.final .eyebrow{color:var(--terrasoft)}
+footer{background:var(--ink);color:#D8CFC4;padding:44px 0;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-family:'Fraunces',Georgia,serif;font-size:18px}
+.floatWa{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 28px rgba(0,0,0,.24);text-decoration:none}
+.floatWa svg{width:30px;height:30px;fill:#fff}
+@media(max-width:900px){
+ .heroGrid,.sobreGrid,.contactGrid{grid-template-columns:1fr}
+ .cards3,.steps{grid-template-columns:1fr}
+ .cards4{grid-template-columns:1fr 1fr}
+ .areaRow{grid-template-columns:52px 1fr}
+ .areaRow p{grid-column:2}
+ nav .nl{display:none}
+ nav.open{position:absolute;top:100%;left:0;right:0;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:18px 22px;gap:16px}
+ nav.open .nl{display:block}
+ #menuBtn{display:block}
+ .hd .btn{display:none}
+ section{padding:56px 0}
+ .hero{padding:48px 0}
+}
+@media(max-width:520px){
+ .cards4{grid-template-columns:1fr}
+ .brand .mono{display:grid;place-items:center;color:#fff}
+.brand b{font-size:16px;white-space:normal}
+ .brand span{font-size:11px}
+ .quoteCard{padding:28px 24px}
+ form{padding:28px 22px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hd">
+  <a class="brand" href="#inicio" aria-label="Dra. Célia Lucas, início">
+   <span class="mono">CL</span>
+   <span><b>Dra. Célia Lucas</b><span>Psicologia Clínica</span></span>
+  </a>
+  <nav id="mainNav" aria-label="Navegação principal">
+   <a class="nl" href="#areas">Áreas</a>
+   <a class="nl" href="#sobre">Sobre</a>
+   <a class="nl" href="#como-funciona">Como funciona</a>
+   <a class="nl" href="#contactos">Contactos</a>
+   <button id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+   <a class="btn" href="https://wa.me/351924077524?text=Ol%C3%A1%2C%20Dra.%20C%C3%A9lia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Marcar consulta</a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+ <div class="hero">
+  <div class="wrap heroGrid">
+   <div>
+    <p class="eyebrow">Psicologia Clínica e da Saúde · Vila Real</p>
+    <h1>Psicologia para o seu <em>bem-estar</em>, com calma e sem pressa.</h1>
+    <p class="sub">Consultas presenciais em Vila Real e online.</p>
+    <p>Um espaço de escuta para olhar para o que sente, compreender os seus padrões e encontrar formas mais leves de lidar com o dia a dia, ao seu ritmo.</p>
+    <div class="ctaRow">
+     <a class="btn" href="https://wa.me/351924077524?text=Ol%C3%A1%2C%20Dra.%20C%C3%A9lia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5.1 2.4 7.2L4.6 28l6.1-1.7c1.6.9 3.4 1.3 5.3 1.3 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm5.9 16.6c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.6-5.6-4.9-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.6c.2 0 .5-.1.7.6l1 2.4c.1.2.1.4 0 .6l-.4.6-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.3 1.2 2.5 1.6 2.8 1.7.3.2.5.1.7-.1l1.1-1.3c.2-.3.4-.2.8-.1l2.3 1.1c.4.2.6.3.7.4 0 .2 0 .8-.3 1.5z"/></svg>Falar no WhatsApp</a>
+     <a class="btn ghost" href="#areas">Ver áreas de atuação</a>
+    </div>
+    <p class="micro">Resposta direta da Dra. Célia, sem intermediários.</p>
+    <div class="pills">
+     <span class="pill">Presencial em Vila Real</span>
+     <span class="pill">Online</span>
+     <span class="pill">CPE 135828</span>
+    </div>
+   </div>
+   <aside class="quoteCard" aria-label="Apresentação">
+    <p class="q">“Psicologia para o seu bem-estar.”</p>
+    <p class="who">Dra. Célia Lucas<span>Psicóloga Clínica e da Saúde</span></p>
+    <ul>
+     <li>Consultas presenciais em Vila Real</li>
+     <li>Consultas online, onde estiver</li>
+     <li>Marcação simples pelo WhatsApp</li>
+    </ul>
+   </aside>
+  </div>
+ </div>
+
+ <section aria-labelledby="dor-titulo">
+  <div class="wrap">
+   <div class="secHead">
+    <p class="eyebrow">Quando procurar apoio</p>
+    <h2 id="dor-titulo">Há fases em que cuidar da mente <em>não pode esperar</em>.</h2>
+    <p class="lead">Nem sempre é fácil perceber o que se passa connosco. Falar com uma psicóloga pode ajudar a organizar o que sente e a dar o primeiro passo.</p>
+   </div>
+   <div class="cards3">
+    <article class="card">
+     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.5 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg></div>
+     <h3>Sentir-se sobrecarregado</h3>
+     <p>Quando o cansaço, a preocupação ou a tristeza começam a pesar todos os dias, um acompanhamento pode trazer clareza e alívio.</p>
+    </article>
+    <article class="card">
+     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+     <h3>Precisar de uma pausa</h3>
+     <p>Parar, respirar e olhar para si com atenção faz parte do cuidado com a saúde. A consulta é esse tempo protegido, só seu.</p>
+    </article>
+    <article class="card">
+     <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5v13z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+     <h3>Compreender-se melhor</h3>
+     <p>Conhecer os seus padrões, emoções e limites ajuda a tomar decisões mais conscientes e a relacionar-se melhor consigo e com os outros.</p>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="areas" id="areas" aria-labelledby="areas-titulo">
+  <div class="wrap">
+   <div class="secHead">
+    <p class="eyebrow">Áreas de atuação</p>
+    <h2 id="areas-titulo">Acompanhamento em <em>Psicologia Clínica e da Saúde</em>.</h2>
+    <p class="lead">Consultas presenciais em Vila Real ou online, pensadas para o seu bem-estar.</p>
+   </div>
+   <div class="areaRow"><span class="num">01</span><h3>Psicologia Clínica</h3><p>Escuta e acompanhamento psicológico, num espaço seguro e confidencial.</p></div>
+   <div class="areaRow"><span class="num">02</span><h3>Psicologia da Saúde</h3><p>Cuidado com a saúde mental como parte do seu bem-estar geral, no corpo e na mente.</p></div>
+   <div class="areaRow"><span class="num">03</span><h3>Bem-estar emocional</h3><p>Um olhar atento ao que sente, para viver o dia a dia com mais equilíbrio.</p></div>
+   <div class="areaRow"><span class="num">04</span><h3>Consultas presenciais</h3><p>Atendimento presencial em Vila Real, num ambiente calmo e acolhedor.</p></div>
+   <div class="areaRow"><span class="num">05</span><h3>Consultas online</h3><p>Acompanhamento à distância, com a mesma atenção, onde quer que esteja.</p></div>
+   <div class="noteBox">O primeiro passo pode ser simples: uma mensagem no WhatsApp.</div>
+  </div>
+ </section>
+
+ <section id="sobre" aria-labelledby="sobre-titulo">
+  <div class="wrap sobreGrid">
+   <div class="arch"><img src="foto-celia.svg" alt="Retrato da Dra. Célia Lucas" width="720" height="960"></div>
+   <div class="sobreTxt">
+    <p class="eyebrow">Sobre</p>
+    <h2 id="sobre-titulo">Conheça a <em>Dra. Célia Lucas</em>.</h2>
+    <p>Psicóloga Clínica e da Saúde em Vila Real, com consultas presenciais e online. O seu trabalho parte de uma ideia simples, que resume no seu folheto: psicologia para o seu bem-estar.</p>
+    <p>Cada pessoa chega com a sua história, o seu ritmo e as suas perguntas. O acompanhamento respeita esse tempo, sem julgamentos e com total confidencialidade.</p>
+    <ul class="checks">
+     <li>Psicóloga Clínica e da Saúde, CPE 135828</li>
+     <li>Consultas presenciais em Vila Real</li>
+     <li>Consultas online</li>
+     <li>Contacto direto pelo WhatsApp e por email</li>
+    </ul>
+    <a class="btn" href="https://wa.me/351924077524?text=Ol%C3%A1%2C%20Dra.%20C%C3%A9lia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Marcar uma consulta</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="diff" aria-labelledby="diff-titulo">
+  <div class="wrap">
+   <div class="secHead">
+    <p class="eyebrow">Porquê a Dra. Célia</p>
+    <h2 id="diff-titulo">Um acompanhamento <em>próximo e simples</em>.</h2>
+   </div>
+   <div class="cards4">
+    <article class="card"><h3>Presencial e online</h3><p>Escolha a forma que melhor se adapta à sua rotina e ao seu momento.</p></article>
+    <article class="card"><h3>Em Vila Real</h3><p>Atendimento presencial em Vila Real, perto de si.</p></article>
+    <article class="card"><h3>Contacto direto</h3><p>Fala diretamente com a Dra. Célia no WhatsApp, sem intermediários.</p></article>
+    <article class="card"><h3>Sem complicações</h3><p>Marcação simples por mensagem, com as informações organizadas desde o início.</p></article>
+   </div>
+  </div>
+ </section>
+
+ <section id="como-funciona" aria-labelledby="como-titulo">
+  <div class="wrap">
+   <div class="secHead">
+    <p class="eyebrow">Como funciona</p>
+    <h2 id="como-titulo">Marcar é <em>simples</em>.</h2>
+   </div>
+   <div class="steps">
+    <article class="step"><span class="n">1</span><h3>Envie uma mensagem</h3><p>Toque num botão de WhatsApp ou preencha o formulário desta página com o seu nome e o assunto.</p></article>
+    <article class="step"><span class="n">2</span><h3>Combine o melhor momento</h3><p>A Dra. Célia responde diretamente e combinam juntos o dia, a hora e o formato, presencial ou online.</p></article>
+    <article class="step"><span class="n">3</span><h3>Comece o acompanhamento</h3><p>Na primeira consulta, partilha o que a preocupa e definem, em conjunto, os próximos passos.</p></article>
+   </div>
+  </div>
+ </section>
+
+ <section aria-labelledby="faq-titulo">
+  <div class="wrap">
+   <div class="secHead">
+    <p class="eyebrow">Perguntas frequentes</p>
+    <h2 id="faq-titulo">Dúvidas <em>comuns</em>.</h2>
+   </div>
+   <div class="faqItem"><button class="faqQ" type="button">As consultas são presenciais ou online?<span class="pm">+</span></button><div class="faqA">As duas opções estão disponíveis. Pode escolher consultas presenciais em Vila Real ou consultas online, conforme a sua preferência e disponibilidade.</div></div>
+   <div class="faqItem"><button class="faqQ" type="button">Como posso marcar uma consulta?<span class="pm">+</span></button><div class="faqA">Basta enviar uma mensagem no WhatsApp para o +351 924 077 524, usar o formulário desta página ou escrever para celiapsiconsultorio@gmail.com.</div></div>
+   <div class="faqItem"><button class="faqQ" type="button">O que devo dizer na primeira mensagem?<span class="pm">+</span></button><div class="faqA">O seu nome e, de forma breve, o assunto que a preocupa. Não precisa de contar tudo na primeira mensagem, o resto conversa-se na consulta.</div></div>
+   <div class="faqItem"><button class="faqQ" type="button">As consultas são confidenciais?<span class="pm">+</span></button><div class="faqA">Sim. O acompanhamento psicológico assenta na confidencialidade e no respeito pela sua privacidade, conforme as regras da profissão.</div></div>
+   <div class="faqItem"><button class="faqQ" type="button">Onde fica o atendimento presencial?<span class="pm">+</span></button><div class="faqA">O atendimento presencial é em Vila Real. Ao marcar pelo WhatsApp, a Dra. Célia confirma consigo todos os detalhes da consulta.</div></div>
+  </div>
+ </section>
+
+ <section class="contact" id="contactos" aria-labelledby="contactos-titulo">
+  <div class="wrap contactGrid">
+   <div>
+    <p class="eyebrow">Contactos</p>
+    <h2 id="contactos-titulo">Fale com a <em>Dra. Célia</em>.</h2>
+    <p class="lead">Envie uma mensagem e receba resposta direta, sem intermediários.</p>
+    <div class="cList">
+     <div class="cItem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg></span><div><b>WhatsApp e telemóvel</b><a href="https://wa.me/351924077524?text=Ol%C3%A1%2C%20Dra.%20C%C3%A9lia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">+351 924 077 524</a></div></div>
+     <div class="cItem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><b>Email</b><a href="mailto:celiapsiconsultorio@gmail.com">celiapsiconsultorio@gmail.com</a></div></div>
+     <div class="cItem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><b>Morada de atendimento</b><span>Vila Real, consultas presenciais e online</span></div></div>
+     <div class="cItem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg></span><div><b>Registo profissional</b><span>CPE 135828</span></div></div>
+    </div>
+   </div>
+   <form id="waForm" novalidate>
+    <h3>Pedido de marcação</h3>
+    <p>Preencha e a mensagem chega pronta ao WhatsApp da Dra. Célia.</p>
+    <label for="nome">O seu nome</label>
+    <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Ex.: Maria Silva" required>
+    <label for="assunto">Assunto</label>
+    <select id="assunto" name="assunto" required>
+     <option value="">Escolha um assunto</option>
+     <option>Psicologia Clínica</option>
+     <option>Psicologia da Saúde</option>
+     <option>Bem-estar emocional</option>
+     <option>Consulta presencial em Vila Real</option>
+     <option>Consulta online</option>
+     <option>Outro assunto</option>
+    </select>
+    <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+   </form>
+  </div>
+ </section>
+
+ <section class="final" aria-labelledby="final-titulo">
+  <div class="wrap">
+   <p class="eyebrow">Psicologia para o seu bem-estar</p>
+   <h2 id="final-titulo">Cuidar de si pode começar com <em>uma mensagem</em>.</h2>
+   <p>Consultas presenciais em Vila Real e online, com a Dra. Célia Lucas, psicóloga clínica e da saúde.</p>
+   <a class="btn" href="https://wa.me/351924077524?text=Ol%C3%A1%2C%20Dra.%20C%C3%A9lia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap foot">
+  <div><b>Dra. Célia Lucas</b><br>Psicologia Clínica e da Saúde · CPE 135828 · Vila Real</div>
+  <div>WhatsApp +351 924 077 524<br>celiapsiconsultorio@gmail.com</div>
+  <div>Presencial e online</div>
+ </div>
+</footer>
+
+<a class="floatWa" href="https://wa.me/351924077524?text=Ol%C3%A1%2C%20Dra.%20C%C3%A9lia%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20consulta." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5.1 2.4 7.2L4.6 28l6.1-1.7c1.6.9 3.4 1.3 5.3 1.3 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm5.9 16.6c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.9-.8-3.3-1.3-5.4-4.6-5.6-4.9-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.6c.2 0 .5-.1.7.6l1 2.4c.1.2.1.4 0 .6l-.4.6-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.3 1.2 2.5 1.6 2.8 1.7.3.2.5.1.7-.1l1.1-1.3c.2-.3.4-.2.8-.1l2.3 1.1c.4.2.6.3.7.4 0 .2 0 .8-.3 1.5z"/></svg></a>
+
+<script>
+var menuBtn=document.getElementById('menuBtn');
+var mainNav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',function(){
+ var open=mainNav.classList.toggle('open');
+ menuBtn.setAttribute('aria-expanded',open?'true':'false');
+});
+mainNav.querySelectorAll('a.nl').forEach(function(a){
+ a.addEventListener('click',function(){mainNav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');});
+});
+document.querySelectorAll('.faqItem').forEach(function(item){
+ var btn=item.querySelector('.faqQ');
+ btn.addEventListener('click',function(){
+  var isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faqItem.open').forEach(function(o){o.classList.remove('open');o.querySelector('.pm').textContent='+';});
+  if(!isOpen){item.classList.add('open');btn.querySelector('.pm').textContent='-';}
+ });
+});
+document.getElementById('waForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ var nome=document.getElementById('nome').value.trim();
+ var assunto=document.getElementById('assunto').value;
+ if(!nome){document.getElementById('nome').focus();return;}
+ if(!assunto){document.getElementById('assunto').focus();return;}
+ var msg='Olá, Dra. Célia, tudo bem? O meu nome é '+nome+'. Assunto: '+assunto+'. Gostaria de marcar uma consulta.';
+ window.open('https://wa.me/351924077524?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
